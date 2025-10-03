@@ -1,0 +1,19 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class C_SpawnParticlesOnSpace : MonoBehaviour
+{
+
+    public int ParticlesToSpawn;
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            gameObject.GetComponent<ParticleSystem>().Emit(ParticlesToSpawn);
+        }
+    }
+
+}
